@@ -1,0 +1,44 @@
+<mvc:View controllerName="com.learning.landingpage.landingpage.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <content>
+            <VBox 
+                width="100%" 
+                alignItems="Center"
+                class="sapUiLargeMarginTop sapUiLargeMarginBegin sapUiLargeMarginEnd"
+                >
+                <Text
+                    text="Build Better Frontends"
+                    class="sapUiLargeFontSize sapUiMediumMarginBottom"
+                    />
+                <Text
+                    text="Learn SAP Fiori UI5 by building real-world interfaces."
+                    class="sapUiSmallMarginBottom"
+                    />
+            </VBox>
+            <HBox 
+                class="sapUiLargeMargin"
+                justifyContent="SpaceAround"
+                wrap="Wrap">
+
+                <VBox width="200px" alignItems="Center">
+                    <Text text="Fast"/>
+                    <Text text="Optimized UI performance" textAlign="Center"/>
+                </VBox>
+
+                <VBox width="200px" alignItems="Center">
+                    <Text text="Modular"/>
+                    <Text text="Component-based architecture" textAlign="Center"/>
+                </VBox>
+            </HBox>
+            <VBox
+                alignItems="Center"
+                class="sapUiLargeMarginBottom">
+                <Button
+                    text="Get Started"
+                    type="Emphasized"/>
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>
