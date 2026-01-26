@@ -1,0 +1,22 @@
+/* Enter your custom styles here */
+
+.profileCard{
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.12);
+    padding: 1.5rem;
+}
+
+.profileName{
+    font-size:1.2rem;
+    font-weight:600;
+}
+
+.profileRole{
+    color:#6a6d70;
+}
+
+.profileStatus{
+    margin-top: 0.5rem;
+    font-weight: 500;
+}
