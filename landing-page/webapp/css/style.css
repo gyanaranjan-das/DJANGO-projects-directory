@@ -1,1 +1,23 @@
-/* Enter your custom styles here */
+.heroTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.heroSubtitle {
+  max-width: 480px;
+  text-align: center;
+  color: #6a6d70;
+}
+
+.featureBox {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1rem;
+  margin: 0.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.ctaSection {
+  margin-top: 2rem;
+}

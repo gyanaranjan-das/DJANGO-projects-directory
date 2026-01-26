@@ -10,11 +10,11 @@
                 >
                 <Text
                     text="Build Better Frontends"
-                    class="sapUiLargeFontSize sapUiMediumMarginBottom"
+                    class="heroTitle sapUiLargeFontSize sapUiMediumMarginBottom"
                     />
                 <Text
                     text="Learn SAP Fiori UI5 by building real-world interfaces."
-                    class="sapUiSmallMarginBottom"
+                    class=" heroSubtitle sapUiSmallMarginBottom"
                     />
             </VBox>
             <HBox 
@@ -22,19 +22,22 @@
                 justifyContent="SpaceAround"
                 wrap="Wrap">
 
-                <VBox width="200px" alignItems="Center">
+                <VBox 
+                    width="200px" 
+                    alignItems="Center"
+                    class="featureBox">
                     <Text text="Fast"/>
                     <Text text="Optimized UI performance" textAlign="Center"/>
                 </VBox>
 
-                <VBox width="200px" alignItems="Center">
+                <VBox width="200px" alignItems="Center" class="featureBox">
                     <Text text="Modular"/>
                     <Text text="Component-based architecture" textAlign="Center"/>
                 </VBox>
             </HBox>
             <VBox
                 alignItems="Center"
-                class="sapUiLargeMarginBottom">
+                class=" ctaSection sapUiLargeMarginBottom">
                 <Button
                     text="Get Started"
                     type="Emphasized"/>
